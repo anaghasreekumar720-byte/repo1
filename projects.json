@@ -1,0 +1,17 @@
+[
+  {
+    "name": "automation-bot",
+    "description": "Python automation system for weather alerts, news emails, and GitHub project updates using GitHub Actions.",
+    "url": "https://github.com/anaghasreekumar720-byte/automation-bot"
+  },
+  {
+    "name": "repo",
+    "description": "No description",
+    "url": "https://github.com/anaghasreekumar720-byte/repo"
+  },
+  {
+    "name": "repo1",
+    "description": "Python automation project for weather alerts, news email, and GitHub API integration using GitHub Actions.",
+    "url": "https://github.com/anaghasreekumar720-byte/repo1"
+  }
+]
